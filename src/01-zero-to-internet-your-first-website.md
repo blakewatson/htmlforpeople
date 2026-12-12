@@ -88,6 +88,8 @@ Once you’ve created your account, go to your [site’s dashboard](https://neoc
 
 Once you’ve done that, click the link to your site at the top of the dashboard.
 
+Before sharing, copy the address of the page that opens (it should look like `https://YOURNAME.neocities.org/`). Open that address in a private browser window and look for the sentence you wrote in step 2. If you still see the starter page, double-check that you uploaded `index.html` and replaced the starter file. Share the address that shows your new page.
+
 **Congratulations, you just made a website!** 🎉
 
 ## Up next

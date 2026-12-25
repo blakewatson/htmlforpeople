@@ -76,6 +76,7 @@ Throughout this book, I will use Neocities as an example. But I'd like to mentio
 - **[Netlify Drop](https://app.netlify.com/drop):** More sophisticated than Neocites, but has a drag-and-drop-folder-to-publish feature and gives you more developer-centric features.
 - **[static.app](https://static.app/):** I don't have personal experience with this one, but it looks like a straightforward service similar to Netlify Drop. The free tier gives you a subdomain and 1 free website.
 - **[Tiiny](https://tiiny.host/):** Offers a similar process as the above services, with support for more formats than just a website. I also don't have personal experience with this service.
+- **[Tinyworks](https://tinyworks.io/):** Upload an HTML file or a ZIP of your website folder. The free plan gives you one website up to 5 MB, without a card. It shows a small badge, and search engines do not list the free site.
 - **[CodePen](https://codepen.io/):** CodePen lets you create a website directly from your web browser. It's similar to using a code editor on your computer, but instead, the files live on CodePen. Work on it until you're ready, then publish it to the internet. You get three files/pages for free. And they offer a subscription to bump that limit up much higher.
 - ~~**[Yay.boo](https://yay.boo/):** Silly name, effortless website publishing. You just drag and drop a folder, pick a name, and your website is online.~~ Yay.boo is currently not accepting signups. They may be coming back soon.
 {% endaside %}
